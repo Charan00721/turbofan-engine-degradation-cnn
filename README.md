@@ -77,6 +77,7 @@ The models are evaluated using:
 Download the NASA C-MAPSS dataset from the source provided above, add it to a Kaggle Notebook, and run the notebook cells in order.
 
 The dataset paths and dependencies may need to be adjusted for other computing environments.
+Zenodo DOI code- 10.5281/zenodo.25558751
 
 ## Author
 
