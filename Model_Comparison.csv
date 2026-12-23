@@ -1,0 +1,3 @@
+Model,Accuracy,Final Validation Accuracy,Final Validation Loss
+CNN from scratch,0.74,0.7928779125213623,0.9946632981300354
+Transfer learning CNN,0.74,0.7718023061752319,0.554176390171051
